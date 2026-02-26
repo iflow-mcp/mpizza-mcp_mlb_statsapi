@@ -1,5 +1,5 @@
 [project]
-name = "mcp_mlb_statsapi"
+name = "iflow-mcp_mpizza-mcp_mlb_statsapi"
 version = "0.2.0"
 description = "Python-based MCP using the mlb-statsapi library to provide three key functionalities(Retrieve Game Results, Retrieve Game Schedule and Retrieve Specific Game Results ) related to MLB games"
 readme = "README.md"
